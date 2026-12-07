@@ -1,0 +1,19 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "juegos-gratis-aviso",
+	"main": "src/index.js",
+	"compatibility_date": "2026-12-01",
+	"observability": { "enabled": true },
+	// Dirección web donde Telegram avisa cuando pulsas «Ya lo tengo» (protegida con clave secreta)
+	"workers_dev": true,
+	"preview_urls": false,
+	// Dos veces al día (UTC): 23:20 y 11:20 hora de Perú
+	"triggers": { "crons": ["20 4,16 * * *"] },
+	"kv_namespaces": [
+		{
+			// Guarda los juegos avisados, los que ya tienes y el último aviso
+			"binding": "ALMACEN",
+			"id": "0313124c6c294db49ba8a9b0249d4dc0"
+		}
+	]
+}

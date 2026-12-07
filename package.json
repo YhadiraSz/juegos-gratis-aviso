@@ -1,0 +1,12 @@
+{
+  "name": "juegos-gratis-aviso",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "desarrollo": "wrangler dev --test-scheduled",
+    "subir": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.171.0"
+  }
+}
